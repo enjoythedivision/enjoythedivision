@@ -10,4 +10,4 @@ I'm particularly interested in how applications are structured internally; how d
 
 Nowadays, I spend most of my time revisiting existing projects, restructuring code/exploring different patterns, experimenting with different implementations and understanding the technologies I use beyond their basic functionality.
 
-Here's to exploring! 💫
+Here's to exploring 💫
